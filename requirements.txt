@@ -1,0 +1,36 @@
+# Core
+python-dotenv>=1.0.0
+pydantic>=2.6.0
+
+# LangChain / LangGraph
+langchain>=0.2.0
+langchain-openai>=0.1.0
+langchain-community>=0.2.0
+langgraph>=0.1.0
+
+# Vector store
+chromadb>=0.5.0
+
+# API
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+httpx>=0.27.0
+
+# ML
+scikit-learn>=1.4.0
+xgboost>=2.0.0
+pandas>=2.2.0
+numpy>=1.26.0
+
+# UI
+streamlit>=1.35.0
+requests>=2.31.0
+
+# Infra
+boto3>=1.34.0
+docker>=7.0.0
+
+# Dev / testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+ruff>=0.4.0
