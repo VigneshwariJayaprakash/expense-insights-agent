@@ -1,4 +1,4 @@
-# 💳 Expense Insights Agent
+# 💳 Expense Insights Agent  - Work in progress
 
 > Agentic AI over Amex corporate card transaction data — built with LangGraph, ChromaDB, FastAPI, and Pydantic.
 
